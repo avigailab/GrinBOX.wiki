@@ -7,12 +7,14 @@
 - [wall-et](https://github.com/wall-et) Efrat Traube
 
 ## Team Diversity
-We are 4 womans, our age range is 22, 
+We are 4 womans, our age range is 21-23.
 
 ## Client
+Sugia Inc
 
 ### Other stakeholders in the project
 - Course team
+- OpalNet Technologies
 
 ## Team Values
 
@@ -22,5 +24,6 @@ We are 4 womans, our age range is 22,
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/wall-et/OPNetpeople)
+Please note that this is a private chat.
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+Please post suggestions and bug report as issues. 
