@@ -1,14 +1,13 @@
 # Team Page
 
 ## Team Members
-- [torvalds](https://github.com/torvalds) Linus Torvalds
-- [douglascrockford Douglas](https://github.com/douglascrockford) Crockford
-- [jeresig](https://github.com/jeresig) John Resig
-- [schacon](https://github.com/schacon) Scott Chacon
-- [jlord](https://github.com/jlord) Jessica Lord<sup>1</sup>
+- [avigailab](https://github.com/avigailab) Avigail Abuhai
+- [orayr](https://github.com/orayr) Ora Yerushalmi
+- [shirlleycohen](https://github.com/shirlleycohen) Shirlley Cohen
+- [wall-et](https://github.com/wall-et) Efrat Traube
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 4 womans, our age range is 22, 
 
 ## Client
 
@@ -22,9 +21,6 @@ We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
 0. C
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
+We discuss development at our [gitter channel](https://gitter.im/wall-et/OPNetpeople)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
