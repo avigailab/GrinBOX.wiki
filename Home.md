@@ -1,2 +1,2 @@
-Welcome to Sugia wiki!
-![home page](https://github.com/avigailab/Sugia/blob/master/images/sugia-home.GIF)
+<h1>Welcome to GrinBOX wiki!</h1>
+![home page](https://github.com/avigailab/Sugia/blob/master/images/home.png)
