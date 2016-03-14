@@ -1,5 +1,5 @@
 # Team Page
-
+![team page](https://github.com/avigailab/Sugia/blob/master/images/team.jpg)
 ## Team Members
 - [avigailab](https://github.com/avigailab) Avigail Abuhai
 - [orayr](https://github.com/orayr) Ora Yerushalmi
