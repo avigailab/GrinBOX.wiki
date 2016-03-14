@@ -48,7 +48,7 @@ In general, use functionNamesLikeThis, variableNamesLikeThis, ClassNamesLikeThis
 
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![Deployment Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/GrinBOX_Diagram.jpg)
 
 
 
