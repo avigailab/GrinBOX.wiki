@@ -3,18 +3,17 @@
 ## Team Members
 - [avigailab](https://github.com/avigailab) Avigail Abuhai
 - [orayr](https://github.com/orayr) Ora Yerushalmi
-- [shirlleycohen](https://github.com/shirlleycohen) Shirlley Cohen
 - [wall-et](https://github.com/wall-et) Efrat Traube
 
 ## Team Diversity
-We are 4 womans, our age range is 21-23. while we may all seam alike, the closer you get the more we differ. out ethnical orign is different from one to another completely. We all eave in Jerusalem but if you are local you know that we grew up in different places. But above all - we are people/ and that is the most diverse thing about us. One of us is artistic while the other is extremely analitic, one is hyperactive and always on the move and another is content to sit aside and watch. we have different hobbies and langueges as well. We always see that our differing reacions to enevts and the happenings contributes to the complete creation and to working together in day to day life.
+We are 3 women, our age range is 21-23. while we may all seam alike, the closer you get the more we differ. our ethnicall origin is different from one to another. We all live in Jerusalem but if you are local you know that we grew up in different places. But above all - we are people. and that is the most diverse thing about us. One of us is artistic while the other is extremely analytic, one is hyperactive and always on the move and another is content to sit aside and watch. we have different hobbies and languages as well. We always see that our differing reactions to events and the happenings contributes to the complete creation and to working together in day to day life.
 
 ## Client
  GrinBox com
 
 ### Other stakeholders in the project
 - Course team
-- Itzchak Grinwald
+- Itzchak Grinwald - entrepreneur and owner
 
 ## Team Values
 
