@@ -18,12 +18,14 @@ SRS Document: https://github.com/avigailab/GrinBOX/blob/master/doc/GrinBOX-SRS.d
 ### Deployment Diagrams
 ![Deplyment Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/deplyment-Diagram.jpg)
 
-
 ### CRC Cards
 ![CRC Cards](https://github.com/avigailab/GrinBOX/blob/master/images/crc-cards.jpg)
+
 ### Class Diagrams
 ![Class Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/class-Diagram.jpg)
+
 ### Behaviour : Sequence and/or State Diagrams
+![State Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/state-Diagram.jpg)
 
 ### Persistence
 Keep your game data , data subscriptions or new buyers .
