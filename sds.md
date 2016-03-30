@@ -18,8 +18,8 @@ SRS Document: https://github.com/avigailab/GrinBOX/blob/master/doc/GrinBOX-SRS.d
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-![CRC](https://github.com/avigailab/GrinBOX/blob/master/images/crc-cards.jpg)
-
+![CRC Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/crc-cards.jpg)
+![Class Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/class-Diagram.jpg)
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
