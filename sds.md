@@ -16,6 +16,8 @@ SRS Document: https://github.com/avigailab/GrinBOX/blob/master/doc/GrinBOX-SRS.d
 ## UML Diagrams
 
 ### Deployment Diagrams
+![Deplyment Diagram](https://github.com/avigailab/GrinBOX/blob/master/images/deplyment-Diagram.jpg)
+
 
 ### CRC Cards
 ![CRC Cards](https://github.com/avigailab/GrinBOX/blob/master/images/crc-cards.jpg)
