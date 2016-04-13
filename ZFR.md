@@ -21,5 +21,24 @@ we are working in a two weeks Iteration in which we divide the most important wo
 * Iteration 4 (N/A) [29/05/16 - 11/06/16]
 * Iteration 5 (Debugging) [12/06/16 - 19/06/16]
 
+### File System
+* css - style sheets
+* doc - general planing documents
+* images - images to use in the program
+* pages - views for the project
+* js - scripts (JavaScri0pt,angular etc)
+
+####Bugs List
+aside from the general issues the bugs will be an issue each labeled as such (bug)
+
+### Documentation
+We will use the ngDocs 1functionality to document the code and components.
+We will add a link to the docs at a later date.
+
+#### Version Control - By Git
+
+
+
+
 
 
