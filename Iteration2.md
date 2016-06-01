@@ -1,0 +1,33 @@
+#Minimum Viable Product
+
+##Iteration Goals
+This iteration was to create views of Gallery page +Lab page, and fix the responsive layout(css).
+our task for this round were:
+* Install ngGallery, create a new controller for gallery and define the images.
+* Add a gallery page- create the view of this page-present the gallery box.
+* Add a lab page.
+* Fix the location of container to center.
+* Fix all responsive layout.
+
+##Iteration Roles
+
+* The Team
+* Scrum Master
+
+##Iteration Current Tasks
+[HuBoard](https://huboard.com/avigailab/GrinBOX#/)
+## Task Status
+[board]:https://github.com/avigailab/GrinBOX/blob/master/images/Screenshot%20from%202016-06-01%2018:48:12.png "board"
+
+##Screenshots
+
+##נקודות למימוש
+
+##הפניות לתרשימים
+
+##Team Meetings
+
+##Iteration Conclusion
+
+##Next Iteration
+
