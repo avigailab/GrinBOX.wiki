@@ -19,7 +19,8 @@ our task for this round were:
 ## Task Status
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/Screenshot%20from%202016-06-01%2018:48:12.png "board")
 ##Screenshots
-
+https://github.com/avigailab/GrinBOX/blob/master/images/gallery.png
+https://github.com/avigailab/GrinBOX/blob/master/images/lab.png
 ##we have new repository(temporary):
 (https://github.com/avigailab/loopback-angular-admin)
 ##Next Iteration
