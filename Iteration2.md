@@ -24,4 +24,6 @@ our task for this round were:
 ##we have new repository(temporary):
 (https://github.com/avigailab/loopback-angular-admin)
 ##Next Iteration
-
+first of all move the temp repository to current repository!!  
+work on admin - add product directive enable to add a new product from admin
+BUG: after reload the route need to be to home page (skip login to admin )    
