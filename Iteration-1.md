@@ -21,14 +21,9 @@ our task for this round were:
 [HuBoard](https://huboard.com/avigailab/GrinBOX#/)
 
 ##Screenshots
-
-##נקודות למימוש
-
-##הפניות לתרשימים
+![title](https://github.com/avigailab/GrinBOX/blob/master/images/i1.png)
 
 ##Team Meetings
 
-##Iteration Conclusion
-
 ##Next Iteration
-
+fix all views +responsive layout+ create gallery +lab views
