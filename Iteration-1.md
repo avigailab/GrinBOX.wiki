@@ -24,6 +24,8 @@ our task for this round were:
 ![title](https://github.com/avigailab/GrinBOX/blob/master/images/i1.png)
 
 ##Team Meetings
+We had a meeting to conclude basic guide lines to the project.
+We mainly decided to use the loopback admin and the mongo-db as well as several other minor decisions concerning the data structure. 
 
 ##Next Iteration
 fix all views +responsive layout+ create gallery +lab views
