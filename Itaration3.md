@@ -1,13 +1,13 @@
 #Minimum Viable Product
 
 ##Iteration Goals
-This iteration was to create views of Gallery page +Lab page, and fix the responsive layout(css).
+This iteration was to connect between website and admin and to add the option of upload imagesin admin.
 our task for this round were:
-* Install ngGallery, create a new controller for gallery and define the images.
-* Add a gallery page- create the view of this page-present the gallery box.
-* Add a lab page.
-* Fix the location of container to center.
-* Fix all responsive layout.
+*Add products from admin(fill data).
+* Get all products from db (which entered from admin) and put its in the scope.
+* in the html- by ng-repeat- present all products (from scope).
+* Add varible to the scope- colors, foreach product give a different color!
+* .
 
 ##Iteration Roles
 
