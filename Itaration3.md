@@ -3,11 +3,11 @@
 ##Iteration Goals
 This iteration was to connect between website and admin and to add the option of upload imagesin admin.
 our task for this round were:
-*Add products from admin(fill data).
+
+* Add products from admin(fill data).
 * Get all products from db (which entered from admin) and put its in the scope.
 * in the html- by ng-repeat- present all products (from scope).
 * Add varible to the scope- colors, foreach product give a different color!
-* .
 
 ##Iteration Roles
 
