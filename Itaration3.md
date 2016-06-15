@@ -18,7 +18,7 @@ our task for this round were:
 ##Iteration Current Tasks
 [HuBoard](https://huboard.com/avigailab/GrinBOX#/)
 ## Task Status
-![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/Screenshot%20from%202016-06-01%2018:48:12.png "board")
+![alt text](https://github.com/avigailab/GrinBOX/blob/old-version/images/u3.png "board")
 ##Screenshots
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/p1.png)
 ##we have new repository(temporary):
