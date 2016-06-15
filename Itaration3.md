@@ -21,7 +21,6 @@ our task for this round were:
 ![alt text](https://github.com/avigailab/GrinBOX/blob/old-version/images/u3.png "board")
 ##Screenshots
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/p1.png)
-##we have new repository(temporary):
-(https://github.com/avigailab/loopback-angular-admin)
+
 ##Next Iteration
 show all products in isotope+ foreach product show their image     
