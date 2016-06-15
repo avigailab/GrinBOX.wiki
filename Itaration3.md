@@ -1,7 +1,7 @@
 #Minimum Viable Product
 
 ##Iteration Goals
-This iteration was to connect between website and admin and to add the option of upload imagesin admin.
+This iteration was to connect between website and admin and to add the option of upload images in admin.
 our task for this round were:
 
 * move the temp repository to current repository
@@ -21,7 +21,6 @@ our task for this round were:
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/Screenshot%20from%202016-06-01%2018:48:12.png "board")
 ##Screenshots
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/p1.png)
-![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/lab.png)
 ##we have new repository(temporary):
 (https://github.com/avigailab/loopback-angular-admin)
 ##Next Iteration
