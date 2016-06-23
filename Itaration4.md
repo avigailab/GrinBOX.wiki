@@ -1,4 +1,3 @@
-#Minimum Viable Product
 
 ##Iteration Goals
 
