@@ -1,4 +1,3 @@
-#Minimum Viable Product
 
 ##Iteration Goals
 This iteration was to connect between website and admin and to add the option of upload images in admin.
