@@ -22,4 +22,4 @@ our task for this round were:
 ![alt text](https://github.com/avigailab/GrinBOX/blob/master/images/p1.png)
 
 ##Next Iteration
-show all products in isotope+ foreach product show their image     
+show all products and add cart model fix all client views and admin dashboard upload current post and images
