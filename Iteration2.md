@@ -1,4 +1,3 @@
-#Minimum Viable Product
 
 ##Iteration Goals
 This iteration was to create views of Gallery page +Lab page, and fix the responsive layout(css).
